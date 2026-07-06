@@ -1,0 +1,2 @@
+# palautukset_fullstackopen
+Palautukset kurssille FullStackOpen
